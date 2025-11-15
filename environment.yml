@@ -1,0 +1,12 @@
+name: tg_groq_webhook
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn[standard]
+      - httpx
+      - groq
+      - python-dotenv
